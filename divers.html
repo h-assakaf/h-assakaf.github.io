@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9CJ20SK5BL"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-9CJ20SK5BL');
+    </script>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NMRFB68V');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hicham Assakaf - Divers</title>
+    <style>
+        /* --- DESIGN ACADÉMIQUE PUR --- */
+        :root {
+            --bg-color: #fdfad9;
+            --text-color: #000000;
+            --link-color: #0000ee;
+            --header-color: #000000;
+            --section-title-color: #5d2c0b;
+            --line-color: #cccccc;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.4;
+            color: var(--text-color);
+            margin: 0;
+            padding: 30px 50px;
+            background-color: var(--bg-color);
+            font-size: 16px;
+        }
+
+        /* --- NAVIGATION SUPÉRIEURE --- */
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin-right: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .controls button {
+            cursor: pointer;
+            border: 1px solid var(--line-color);
+            background: transparent;
+            color: var(--text-color);
+            font-family: inherit;
+            padding: 2px 8px;
+            font-size: 0.9em;
+            margin-left: 10px;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--line-color);
+            margin: 0;
+        }
+
+        h1.site-title {
+            font-size: 1.1em;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: normal;
+            color: var(--header-color);
+            margin: 15px 0;
+        }
+
+        /* --- SECTIONS --- */
+        h2.section-title {
+            font-size: 1em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--section-title-color);
+            text-decoration: underline;
+            font-weight: normal;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p { margin-top: 0; margin-bottom: 15px; }
+        a { color: var(--link-color); }
+
+        /* --- STYLE POUR LE GIF --- */
+        .gif-container {
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        .misc-gif {
+            max-width: 150px; 
+            height: auto; 
+            border: none; 
+            box-shadow: none;
+        }
+
+        /* Adaptabilité mobile */
+        @media (max-width: 768px) {
+            body { padding: 15px; }
+            .top-nav { flex-direction: column; align-items: flex-start; gap: 15px; }
+        }
+
+        /* --- SYSTÈME DE LANGUES --- */
+        .en-only { display: none !important; }
+        body.english-mode .fr-only { display: none !important; }
+        body.english-mode .en-only { display: block !important; }
+        body.english-mode span.en-only { display: inline !important; }
+    </style>
+    <link rel="canonical" href="https://h-assakaf.github.io/divers.html">
+    <meta name="description" content="Hicham Assakaf - page divers.">
+</head>
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NMRFB68V"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <div class="top-nav">
+        <div class="nav-links">
+            <span class="fr-only">
+                <a href="index.html">Accueil</a>
+                <a href="recherche.html">Recherche</a>
+                <a href="enseignements.html">Enseignements</a>
+                <a href="divers.html">Divers</a>
+            </span>
+            <span class="en-only">
+                <a href="index.html">Home</a>
+                <a href="recherche.html">Research</a>
+                <a href="enseignements.html">Teaching</a>
+                <a href="divers.html">Misc</a>
+            </span>
+        </div>
+        <div class="controls">
+            <button id="lang-btn" onclick="toggleLanguage()">EN</button>
+        </div>
+    </div>
+
+    <hr>
+    <h1 class="site-title">Hicham Assakaf</h1>
+    <hr>
+
+    <section id="divers" style="margin-top: 30px;">
+        <h2 class="section-title fr-only">Divers</h2>
+        <h2 class="section-title en-only">Miscellaneous</h2>
+        
+        <p class="fr-only">À venir...</p>
+        <p class="en-only">To come...</p>
+        
+        <div class="gif-container">
+            <img src="hmmm.gif" alt="hmmm" class="misc-gif">
+        </div>
+    </section>
+
+    <script>
+        function applyLanguage() {
+            var btn = document.getElementById('lang-btn');
+            if (localStorage.getItem('siteLang') === 'en') {
+                document.body.classList.add('english-mode');
+                btn.textContent = "FR";
+            } else {
+                document.body.classList.remove('english-mode');
+                btn.textContent = "EN";
+            }
+        }
+
+        function toggleLanguage() {
+            var btn = document.getElementById('lang-btn');
+            document.body.classList.toggle('english-mode');
+            
+            if (document.body.classList.contains('english-mode')) {
+                localStorage.setItem('siteLang', 'en');
+                btn.textContent = "FR";
+            } else {
+                localStorage.setItem('siteLang', 'fr');
+                btn.textContent = "EN";
+            }
+        }
+
+        window.onload = applyLanguage;
+    </script>
+</body>
+</html>
