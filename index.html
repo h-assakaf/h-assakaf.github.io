@@ -94,11 +94,11 @@
             align-items: flex-start;
         }
 
-        .profile-photo {
-            width: 280px; 
-            height: auto;
-            border: 1px solid var(--line-color);
-        }
+        .photo-block { width: 282px; margin: 0; flex-shrink: 0; }
+        .photo-frame { position: relative; width: 280px; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid var(--line-color); }
+        .photo-frame img { position: absolute; width: 182.93%; max-width: none; height: auto; left: -58.54%; top: -12.57%; }
+        .photo-credit { font-size: 0.75em; color: #777777; margin-top: 4px; }
+        .photo-credit a { color: inherit; text-decoration: underline; }
 
         .profile-text {
             flex: 1;
@@ -152,7 +152,7 @@
     </style>
     <link rel="canonical" href="https://h-assakaf.github.io/">
     <meta name="description" content="Hicham Assakaf, doctorant en mathématiques à l'IMJ-PRG (Paris) : W-algèbres déformées et théorie des représentations des groupes quantiques.">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://h-assakaf.github.io/#person", "name": "Hicham Assakaf", "givenName": "Hicham", "familyName": "Assakaf", "url": "https://h-assakaf.github.io/", "image": "https://h-assakaf.github.io/photo.jpeg", "jobTitle": "Doctorant en mathématiques", "affiliation": {"@type": "Organization", "name": "IMJ-PRG", "url": "https://www.imj-prg.fr/"}, "knowsAbout": ["W-algèbres déformées", "Groupes quantiques", "Théorie des représentations"]}, {"@type": "ScholarlyArticle", "name": "Fundamental fields in the deformed W-algebra", "url": "https://arxiv.org/abs/2604.09471", "author": {"@id": "https://h-assakaf.github.io/#person"}}, {"@type": "ScholarlyArticle", "name": "Yang-Baxter Extremal Characters of Wreath Products of Finite Groups with the Infinite Symmetric Group", "url": "https://doi.org/10.1007/s10468-026-10419-z", "author": {"@id": "https://h-assakaf.github.io/#person"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://h-assakaf.github.io/#person", "name": "Hicham Assakaf", "givenName": "Hicham", "familyName": "Assakaf", "url": "https://h-assakaf.github.io/", "image": "https://h-assakaf.github.io/photor.jpeg", "jobTitle": "Doctorant en mathématiques", "affiliation": {"@type": "Organization", "name": "IMJ-PRG", "url": "https://www.imj-prg.fr/"}, "knowsAbout": ["W-algèbres déformées", "Groupes quantiques", "Théorie des représentations"]}, {"@type": "ScholarlyArticle", "name": "Fundamental fields in the deformed W-algebra", "url": "https://arxiv.org/abs/2604.09471", "author": {"@id": "https://h-assakaf.github.io/#person"}}, {"@type": "ScholarlyArticle", "name": "Yang-Baxter Extremal Characters of Wreath Products of Finite Groups with the Infinite Symmetric Group", "url": "https://doi.org/10.1007/s10468-026-10419-z", "author": {"@id": "https://h-assakaf.github.io/#person"}}]}</script>
 </head>
 <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NMRFB68V"
@@ -185,7 +185,13 @@
 
     <!-- PROFIL (Uniquement sur l'accueil) -->
     <div class="profile-section">
-        <img src="photo.jpeg" alt="Hicham Assakaf" class="profile-photo">
+        <figure class="photo-block">
+            <div class="photo-frame"><img src="photor.jpeg" alt="Hicham Assakaf"></div>
+            <figcaption class="photo-credit">
+                <span class="fr-only">Photo : <a href="https://sites.google.com/view/francesca-paganelli-math/home" target="_blank">Francesca Paganelli</a></span>
+                <span class="en-only">Photo: <a href="https://sites.google.com/view/francesca-paganelli-math/home" target="_blank">Francesca Paganelli</a></span>
+            </figcaption>
+        </figure>
         
         <div class="profile-text">
             <p class="fr-only">
